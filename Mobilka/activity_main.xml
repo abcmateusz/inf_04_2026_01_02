@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="top|center_horizontal"
+    android:background="#2E7CB8">
+
+    <ImageView
+        android:id="@+id/obrazPytania"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_marginBottom="16dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="Zdjęcie do pytania"
+        android:src="@drawable/zad1" />
+
+    <TextView
+        android:id="@+id/textTrescPytania"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Które to schronisko?"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center" />
+
+    <RadioGroup
+        android:id="@+id/radioGroupOdpowiedzi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/radioA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Na Rysiance."
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:buttonTint="#FFFFFF" />
+
+        <RadioButton
+            android:id="@+id/radioB"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Na Wielkiej Raczy."
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:buttonTint="#FFFFFF" />
+
+        <RadioButton
+            android:id="@+id/radioC"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Na Wielkiej Rycerzowej."
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:buttonTint="#FFFFFF" />
+
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/przyciskDalej"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DALEJ"
+        android:textColor="#2E7CB8"
+        android:textSize="16sp"
+        android:backgroundTint="#FFFFFF"
+        android:paddingHorizontal="32dp" />
+
+</LinearLayout>
